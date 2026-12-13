@@ -37,3 +37,6 @@ The Bluetooth module receives commands from a paired device and sends them to th
 - Add obstacle detection.
 - Implement smartphone-based controls.
 - Integrate sensors for autonomous navigation.
+
+## Circuit Diagram
+![RC Car Circuit Diagram](Documentation/Circuit_Diagram.png)
