@@ -40,4 +40,4 @@ The Bluetooth module receives commands from a paired device and sends them to th
 
 ## Circuit Diagram
 ## Circuit Diagram
-![Circuit Diagram](./Images/Circuit_Diagram.png)
+![Circuit Diagram](922594a2-70d3-4f8c-885c-69eaf861c82b.PNG)
