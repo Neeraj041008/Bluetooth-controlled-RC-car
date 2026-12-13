@@ -39,5 +39,4 @@ The Bluetooth module receives commands from a paired device and sends them to th
 - Integrate sensors for autonomous navigation.
 
 ## Circuit Diagram
-## Circuit Diagram
 ![Circuit Diagram](922594a2-70d3-4f8c-885c-69eaf861c82b.PNG)
